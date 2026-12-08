@@ -1,5 +1,5 @@
 import { useEffect } from "react"
-import { useThemeStore } from "@/shared/stores/theme.store"
+import { useThemeStore } from "../stores/theme.store"
 
 const getSystemTheme = () => (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
 
