@@ -1,5 +1,5 @@
-import { Button } from "@/components/ui/button"
-import { ThemeListener } from "./shared/plugins/ThemeListener"
+import { Button } from "@/shared/components/ui/button"
+import { ThemeListener } from "@/shared/plugins/ThemeListener"
 
 export const FDGApp = () => {
   return (
