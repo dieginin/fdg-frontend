@@ -1,12 +1,11 @@
-import { Button } from "@/shared/components/ui/button"
+import { RouterProvider } from "react-router"
 import { ThemeListener } from "@/shared/plugins/ThemeListener"
+import { appRouter } from "@/router/app.router"
 
 export const FDGApp = () => {
   return (
     <>
-      <div className='flex items-center justify-center min-h-svh'>
-        <Button>Farm Disc Golf</Button>
-      </div>
+      <RouterProvider router={appRouter} />
       <ThemeListener />
     </>
   )
