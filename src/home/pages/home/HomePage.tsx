@@ -12,8 +12,8 @@ export const HomePage = () => {
       <div className='w-full h-px my-7 bg-linear-to-r from-transparent via-foreground/50 to-transparent' />
 
       <GamesStatus />
-      <List heading='ON THE COURSE' emptyListMsg='No games in progress. Start one when the group is at the first tee' />
-      <List heading='PAST GAMES' emptyListMsg='Terminated games will be kept here' />
+      <List heading='ON THE COURSE' listType='currentRounds' />
+      <List heading='PAST GAMES' listType='finishedRounds' />
     </div>
   )
 }
